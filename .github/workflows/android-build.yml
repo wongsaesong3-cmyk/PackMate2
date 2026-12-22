@@ -1,4 +1,4 @@
-name: Build PackMate1 APK
+name: Build PackMate2 APK
 
 on:
   workflow_dispatch:
@@ -47,12 +47,13 @@ jobs:
         working-directory: android
         run: ./gradlew assembleDebug
 
-      - name: Rename & Upload APK Artifact
+      - name: Rename APK
         run: |
           mkdir -p dist
-          cp android/app/build/outputs/apk/debug/app-debug.apk dist/PackMate1.apk
+          cp android/app/build/outputs/apk/debug/app-debug.apk dist/PackMate2.apk
+
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: PackMate1-apk
-          path: dist/PackMate1.apk
+          name: PackMate2-apk
+          path: dist/PackMate2.apk
