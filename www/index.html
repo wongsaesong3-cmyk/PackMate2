@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PackMate1</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>PackMate1</h1>
+    <p class="sub">จำนวนขนม = ถุง × ชิ้นต่อถุง (ช่วง 1–1,000)</p>
+
+    <div class="field">
+      <label for="bags">ช่องที่ 1 • จำนวนถุง</label>
+      <div class="input-wrap">
+        <input id="bags" type="number" inputmode="numeric" min="1" max="1000" placeholder="เช่น 6" />
+        <span class="unit">ถุง</span>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="pieces">ช่องที่ 2 • จำนวนชิ้นต่อถุง</label>
+      <div class="input-wrap">
+        <input id="pieces" type="number" inputmode="numeric" min="1" max="1000" placeholder="เช่น 9" />
+        <span class="unit">ชิ้น/ถุง</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="calcBtn" type="button" class="btn-calc">คำนวณ</button>
+      <button id="clearBtn" type="button" class="btn-clear">ล้าง</button>
+    </div>
+
+    <div id="alertBox" class="alert" role="alert" aria-live="polite"></div>
+
+    <section class="result-box" aria-label="ผลลัพธ์">
+      <div class="result-label">ผลลัพธ์</div>
+      <div id="resultVal" class="result-val">- ชิ้น</div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
