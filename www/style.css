@@ -1,0 +1,139 @@
+:root {
+  --bg: #071326;
+  --card: #0e2244;
+  --accent: #38bdf8;
+  --gold: #facc15;
+  --text: #f8fafc;
+  --danger: #f87171;
+  --ok: #4ade80;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: linear-gradient(160deg, var(--bg), #0f2952);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.app {
+  width: 100%;
+  max-width: 420px;
+  background: var(--card);
+  border: 2px solid var(--gold);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.45);
+}
+
+h1 {
+  margin: 0 0 4px;
+  color: var(--gold);
+  font-size: 1.65rem;
+  text-align: center;
+}
+
+.sub {
+  margin: 0 0 18px;
+  text-align: center;
+  color: #bae6fd;
+  font-size: 0.92rem;
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.input-wrap {
+  display: flex;
+  align-items: center;
+  background: #071326;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+input {
+  flex: 1;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  padding: 12px;
+  font-size: 1.05rem;
+  outline: none;
+}
+
+.unit {
+  padding: 0 12px;
+  color: var(--gold);
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-calc {
+  background: var(--accent);
+  color: #041024;
+}
+
+.btn-clear {
+  background: #334155;
+  color: var(--text);
+}
+
+.alert {
+  margin-top: 14px;
+  min-height: 22px;
+  color: var(--danger);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.result-box {
+  margin-top: 8px;
+  background: #071326;
+  border-left: 4px solid var(--ok);
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.result-label {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+.result-val {
+  margin-top: 4px;
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: var(--ok);
+}
